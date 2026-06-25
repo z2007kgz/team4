@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="@string/dashboard" />
+    <item
+        android:id="@+id/nav_products"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/products" />
+    <item
+        android:id="@+id/nav_suppliers"
+        android:icon="@android:drawable/ic_menu_call"
+        android:title="@string/suppliers" />
+    <item
+        android:id="@+id/nav_purchase"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="@string/purchase" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="@string/profile" />
+</menu>

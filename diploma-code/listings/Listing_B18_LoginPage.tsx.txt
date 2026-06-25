@@ -1,0 +1,84 @@
+ПРИЛОЖЕНИЕ Б
+
+Листинг Б.18 – Страница входа в систему (клиентская часть)
+Файл: frontend/src/views/auth/LoginPage.tsx
+Язык: TypeScript, React
+
+import { useMemo, useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+import { Lock, User } from 'lucide-react'
+import { toast } from 'sonner'
+
+import { api } from '../../lib/api'
+import { Card } from '../../ui/primitives/Card'
+import { Input } from '../../ui/primitives/Input'
+import { Button } from '../../ui/primitives/Button'
+import { useAuthStore } from '../../state/authStore'
+import { AuthBackground } from './AuthBackground'
+
+export function LoginPage() {
+  const { t } = useTranslation();
+  const navigate = useNavigate()
+  const setSession = useAuthStore((s) => s.setSession)
+  const [username, setUsername] = useState('admin')
+  const [password, setPassword] = useState('admin123')
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+
+  const canSubmit = useMemo(
+    () => username.trim().length >= 3 && password.trim().length >= 6 && !busy,
+    [username, password, busy],
+  )
+
+  async function onSubmit(e: React.FormEvent) {
+    e.preventDefault()
+    setBusy(true)
+    setError(null)
+    try {
+      const res = await api.post('/auth/login', { username, password })
+      setSession(res.data.accessToken, res.data.user)
+      toast.success(t('auth.welcome'))
+      navigate('/app')
+    } catch (err: any) {
+      const message =
+        err?.response?.data?.message || err?.message || 'Could not sign in. Try again.'
+      setError(message)
+      toast.error('Login failed', { description: message })
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  return (
+    <div className="relative min-h-full">
+      <AuthBackground />
+      <div className="mx-auto flex min-h-full max-w-7xl items-center justify-center px-4 py-10">
+        <div className="w-full max-w-md">
+          <Card className="p-6">
+            <form onSubmit={onSubmit} className="space-y-3">
+              <Input
+                icon={<User className="h-4 w-4" />}
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                autoComplete="username"
+              />
+              <Input
+                icon={<Lock className="h-4 w-4" />}
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                type="password"
+                autoComplete="current-password"
+              />
+              {error ? <div className="text-rose-200">{error}</div> : null}
+              <Button className="w-full" disabled={!canSubmit} type="submit">
+                {busy ? t('auth.signingIn') : t('auth.signIn')}
+              </Button>
+              <Link to="/register">{t('auth.createOne')}</Link>
+            </form>
+          </Card>
+        </div>
+      </div>
+    </div>
+  )
+}

@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Warehouse Procurement</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="register_success">Registration successful</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="add_product">Add Product</string>
+    <string name="edit_product">Edit Product</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="products">Products</string>
+    <string name="suppliers">Suppliers</string>
+    <string name="purchase">Purchase</string>
+    <string name="profile">Profile</string>
+    <string name="total_products">Total stock quantity: %1$d</string>
+    <string name="low_stock_count">Products at minimum stock: %1$d</string>
+    <string name="purchase_created">Purchase request created</string>
+    <string name="stock_operation_done">Stock %1$s operation completed</string>
+    <string name="welcome_user">Hello, %1$s</string>
+    <string name="logout">Logout</string>
+    <string name="role_admin">Role: Administrator</string>
+    <string name="role_user">Role: User</string>
+</resources>

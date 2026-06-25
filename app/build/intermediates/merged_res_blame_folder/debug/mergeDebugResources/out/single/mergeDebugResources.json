@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_reports.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_warehouse_operations.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_warehouse_operations.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_suppliers.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_suppliers.xml"
+    },
+    {
+        "merged": "com.example.warehouseprocurement.app-debug-43:/layout_fragment_profile.xml.flat",
+        "source": "com.example.warehouseprocurement.app-main-45:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_add_product.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_add_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_dashboard.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_dialog_product.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\dialog_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_item_supplier.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\item_supplier.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_activity_registration.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\activity_registration.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_products.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_products.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_fragment_purchase.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\fragment_purchase.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-debug-43:\\layout_item_stock_movement.xml.flat",
+        "source": "C:\\Users\\COMP3\\.gradle\\daemon\\9.0-milestone-1\\com.example.warehouseprocurement.app-main-45:\\layout\\item_stock_movement.xml"
+    }
+]
